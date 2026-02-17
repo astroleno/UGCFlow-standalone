@@ -1,0 +1,34 @@
+{
+  "name": "ugc-flow",
+  "version": "1.0.0",
+  "description": "UGC 广告视频生产工作流",
+  "type": "commonjs",
+  "scripts": {
+    "server": "node server/index.js",
+    "dev": "cd frontend && npx vite",
+    "dev:all": "node scripts/dev-all.js",
+    "run:all": "node scripts/dev-all.js",
+    "build": "cd frontend && npx vite build",
+    "postinstall": "cd frontend && pnpm install"
+  },
+  "dependencies": {
+    "archiver": "^6.0.1",
+    "better-sqlite3": "^11.10.0",
+    "canvas": "^3.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "lru-cache": "^10.4.3",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.33.0",
+    "undici": "^7.0.0",
+    "uuid": "^9.0.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

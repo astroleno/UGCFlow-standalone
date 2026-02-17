@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UGC Flow</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              background: '#0A0A0A',
+              foreground: '#FAFAFA',
+              muted: {
+                DEFAULT: '#171717',
+                foreground: '#737373',
+              },
+              card: {
+                DEFAULT: '#0F0F0F',
+                foreground: '#FAFAFA',
+              },
+              popover: {
+                DEFAULT: '#0A0A0A',
+                foreground: '#FAFAFA',
+              },
+              border: '#262626',
+              input: '#1A1A1A',
+              primary: {
+                DEFAULT: '#FAFAFA',
+                foreground: '#0A0A0A',
+              },
+              accent: {
+                DEFAULT: '#D4AF37', // Gold
+                foreground: '#0A0A0A',
+                hover: '#B8941F',
+              },
+              destructive: {
+                DEFAULT: '#7f1d1d',
+                foreground: '#fef2f2',
+              },
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              display: ['Inter Tight', 'sans-serif'],
+              mono: ['JetBrains Mono', 'monospace'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            letterSpacing: {
+              tighter: '-0.04em',
+              tight: '-0.02em',
+              normal: '0em',
+              wide: '0.05em',
+              wider: '0.1em',
+              widest: '0.2em',
+            },
+            borderRadius: {
+              lg: '0px',
+              md: '0px',
+              sm: '0px',
+              DEFAULT: '0px',
+            },
+            animation: {
+              'in': 'fadeIn 0.5s cubic-bezier(0.25, 0, 0, 1) forwards',
+              'underline-grow': 'underlineGrow 0.3s ease-out forwards',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(10px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              underlineGrow: {
+                '0%': { transform: 'scaleX(0)' },
+                '100%': { transform: 'scaleX(1)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #0A0A0A;
+        color: #FAFAFA;
+        font-family: 'Inter', sans-serif;
+        -webkit-font-smoothing: antialiased;
+        /* Subtle Noise Texture */
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+      }
+      
+      /* Typography Utilities */
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Inter Tight', sans-serif;
+        letter-spacing: -0.02em;
+      }
+      
+      .font-display { font-family: 'Inter Tight', sans-serif; }
+      .font-serif-accent { font-family: 'Playfair Display', serif; }
+      
+      /* Selection */
+      ::selection {
+        background-color: #D4AF37;
+        color: #0A0A0A;
+      }
+
+      /* Scrollbar */
+      ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0A0A0A;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #262626;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #D4AF37;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
